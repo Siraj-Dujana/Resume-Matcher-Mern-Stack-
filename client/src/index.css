@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Navy palette */
+    --navy: 220 65% 18%;
+    --navy-light: 220 60% 30%;
+    --navy-dark: 220 70% 12%;
+
+    /* Core */
+    --background: 220 20% 97%;
+    --foreground: 220 65% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 65% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 65% 12%;
+
+    /* Brand */
+    --primary: 220 65% 18%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 220 20% 94%;
+    --secondary-foreground: 220 65% 18%;
+    --muted: 220 15% 92%;
+    --muted-foreground: 220 10% 46%;
+    --accent: 220 60% 95%;
+    --accent-foreground: 220 65% 18%;
+
+    /* Feedback */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 68% 38%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 38 92% 12%;
+
+    /* Borders & Input */
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 220 65% 18%;
+    --radius: 0.625rem;
+
+    /* Design tokens */
+    --gradient-hero: linear-gradient(135deg, hsl(220 70% 12%), hsl(220 60% 22%), hsl(230 55% 28%));
+    --gradient-primary: linear-gradient(135deg, hsl(220 65% 18%), hsl(220 60% 30%));
+    --gradient-accent: linear-gradient(135deg, hsl(152 68% 38%), hsl(170 60% 42%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(220 20% 98%));
+
+    --shadow-sm: 0 1px 2px hsl(220 65% 18% / 0.04);
+    --shadow-md: 0 4px 12px hsl(220 65% 18% / 0.08);
+    --shadow-lg: 0 8px 30px hsl(220 65% 18% / 0.12);
+    --shadow-glow: 0 0 30px hsl(220 65% 18% / 0.15);
+    --shadow-success: 0 4px 20px hsl(152 68% 38% / 0.25);
+
+    --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+  .shadow-elegant {
+    box-shadow: var(--shadow-md);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-lg);
+  }
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  .shadow-success {
+    box-shadow: var(--shadow-success);
+  }
+  .transition-fast {
+    transition: var(--transition-fast);
+  }
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  .text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-accent {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
